@@ -116,3 +116,7 @@ Deploy the smart contract to Stellar's Soroban network and interact with it usin
 ---
 
 **Stellar Notes DApp** - Securing Your Thoughts on the Blockchain
+
+Link
+https://stellar.expert/explorer/testnet/tx/eb89e41316d28167d73326d1326d34eb98eddf7fd7e932bde10940355a08c11d
+https://lab.stellar.org/r/testnet/contract/CD3FRHHST2JVGP6U6P7S44ZBIWGUVWCEPDJN7DPC4TRZIOCFVP2QCMUM
